@@ -1,0 +1,6 @@
+A: 477/5000 = 9.54%
+B: 573/5000 = 11.46%
+Difference: 1.92 points
+Relative lift: 20.1%
+z = 3.13, p-value = 0.0017
+95% CI: 0.72 to 3.12 points

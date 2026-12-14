@@ -1,0 +1,15 @@
+🧪 A/B Test Analysis
+
+Question: does a new checkout button convert better? (simulated data, 10,000 users)
+
+🔹 Button A: 9.54%
+🔹 Button B: 11.46%
+🔹 p-value: 0.0017
+
+Recommendation: roll out B gradually and keep an eye on order value.
+
+My takeaway: a higher number is not enough; check that the difference is unlikely to be chance.
+
+GitHub: [your repo link]
+
+#ABTesting #Statistics #DataAnalytics #Python #BTech #AIandDS #LearningInPublic
